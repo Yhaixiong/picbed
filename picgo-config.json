@@ -1,0 +1,14 @@
+{
+  "picBed": {
+    "current": "github",
+    "uploader": "github",
+    "github": {
+      "repo": "Yhaixiong/picbed",
+      "token": "ghp_你的TOKEN填这里",
+      "path": "img/",
+      "customUrl": "https://cdn.jsdelivr.net/gh/Yhaixiong/picbed",
+      "branch": "main"
+    }
+  },
+  "picgoPlugins": {}
+}
